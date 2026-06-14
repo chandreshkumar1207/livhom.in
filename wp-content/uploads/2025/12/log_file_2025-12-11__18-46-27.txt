@@ -1,0 +1,81 @@
+
+---Downloaded files---
+The import files for: Import Cohous were successfully downloaded!
+Initial max execution time = 120
+Files info:
+Site URL = http://localhost/livehome
+Data file = C:\xampp\htdocs\livehome/wp-content/themes/cohous/sample-data/contents-demo.xml
+Widget file = C:\xampp\htdocs\livehome/wp-content/themes/cohous/sample-data/widget-settings.json
+Customizer file = C:\xampp\htdocs\livehome/wp-content/themes/cohous/sample-data/customizer-data.dat
+Redux files:
+not defined!
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+---Importing widgets---
+Primary Sidebar : 
+
+cohous Search - No Title - Imported
+cohous Recent Posts - No Title - Imported
+Tag Cloud - Tags - Imported
+Custom HTML - About Us - Imported
+
+Sidebar Services : 
+
+servies_menu-widget - No Title - Site does not support widget
+
+Header Text : 
+
+Custom HTML - No Title - Imported
+Custom HTML - No Title - Imported
+Custom HTML - No Title - Imported
+
+Footer One Widget : 
+
+Custom HTML - No Title - Imported
+
+Footer Two Widget : 
+
+Custom HTML - No Title - Imported
+
+Footer Three Widget : 
+
+Custom HTML - No Title - Imported
+
+Footer Four Widget : 
+
+Text - No Title - Imported
+
+
+
+---Importing customizer settings---
+Error: The customizer import file is not in a correct format. Please make sure to use the correct customizer import file.
+
+---ocdi/after_import---
+
